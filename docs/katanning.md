@@ -11,7 +11,7 @@ este prospecto substituiu Glenburgh: `docs/busca-prospecto.md`.
   cai a 117,94° E e 33,58° S, a leste de Katanning. Nos furos vale `BEST_EAST`/`BEST_NORTH`;
   `AMG_E`/`AMG_N` são de uma grade local (diferença de 564 km e 6.270 km).
 - **Solo em duas campanhas no mesmo arquivo**, distinguidas só pela grafia do tipo:
-  - **A** (`SOIL`): 5.334 amostras, 50 m na linha e cerca de 200 m entre linhas, de junho de 2011
+  - **A** (`SOIL`): 5.334 amostras, 50 m na linha e cerca de 190 m entre linhas (medido em Lukin, azimute de 64°), de junho de 2011
     a abril de 2012, numa área de 17,5 × 19 km. É a usada daqui em diante.
   - **B** (`Soil`): 5.188 amostras a cerca de 97 m, regional (67 × 89 km). Só 32 amostras ficam a
     até 50 m da A. Fica para o mapa da E5.
@@ -28,7 +28,7 @@ este prospecto substituiu Glenburgh: `docs/busca-prospecto.md`.
 ## E1 — Composição
 19 partes com até 15% abaixo do limite na campanha A: Au, Ag, As, Hg, Cu, Pb, Zn, Ni, Co, Cr, Mo,
 Cd, Fe, Mn, Ca, Mg, Ba, Ce, Th. Abaixo do limite vira 0,65 × limite. Bi, Sb, Te, Tl, Re, Ta e Pt
-ficaram fora (73% a 100% abaixo do limite); W, com 25%, também. 5.327 amostras têm as 19 partes.
+ficaram fora (76% a 100% abaixo do limite); W, com 25%, também. 5.327 amostras têm as 19 partes.
 
 | Par com Au | var(log(Au/x)) | Correlação, log bruto | Correlação, CLR |
 |---|---|---|---|
@@ -41,9 +41,10 @@ ficaram fora (73% a 100% abaixo do limite); W, com 25%, também. 5.327 amostras 
 
 - **O par do Au aqui é a Ag, não o As.** Em Glenburgh (digestão por água-régia) era o As. Na
   lixiviação iônica, Au e Ag móveis andam juntos; o As quase não acompanha.
-- **Na CLR, a correlação não colapsa para negativa como em Glenburgh.** O Au varia menos em
-  relação às outras partes (é tudo fração móvel, todas com variância alta), e a média
-  geométrica não é dominada por ele. A matriz de variação continua sendo a medida coerente.
+- **Na CLR, a correlação não colapsa para negativa como em Glenburgh.** Lá, a variância do log
+  do Au (1,81) era 13 a 60 vezes a das outras partes (0,03 a 0,14) e dominava a média
+  geométrica. Aqui, com lixiviação iônica, todas as partes variam muito (0,32 a 1,80), e o Au
+  (2,99) só 2 a 9 vezes mais. A matriz de variação continua sendo a medida coerente.
 - **Mg e Ca perto do Au** sugerem controle de carbonato ou de regolito no que a lixiviação
   extrai. Hipótese, não testada.
 
