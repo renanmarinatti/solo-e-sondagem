@@ -11,6 +11,7 @@ dependencies = [
     "pyproj>=3.8.0",
     "pyyaml",
     "requests",
+    "scikit-learn>=1.10.0",
     "scipy>=1.18.1",
 ]
 

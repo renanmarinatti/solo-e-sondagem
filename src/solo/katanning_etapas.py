@@ -133,9 +133,7 @@ def main() -> None:
     holes["metodo"] = holes["furo"].map(family)
     near = holes[holes["dist_solo_m"] <= LINK_M].copy()
     near["solo_antes"] = near["solo_data"] < near["inicio"]
-    print(
-        f"E3 — furos com análise: {len(holes)}; positivos: {holes['positivo'].sum()}"
-    )
+    print(f"E3 — furos com análise: {len(holes)}; positivos: {holes['positivo'].sum()}")
     print(f"E3 — a até {LINK_M:.0f} m do solo A: {len(near)}")
     print(near.groupby(["tipo", "prospecto"])[["positivo", "positivo_05"]].agg(["size", "sum"]))
     print("E3 — método de Au por tipo:", near.groupby("tipo")["metodo"].value_counts().to_dict())
