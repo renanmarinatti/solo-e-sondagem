@@ -1,0 +1,8 @@
+# Fontes públicas do case: relatórios WAMEX (Austrália Ocidental), lidos pela API do GeoDocs.
+# Só a geoquímica de superfície e a sondagem; anexos, plantas e modelos 3D ficam de fora.
+lista: &lista https://geodocs.dmirs.wa.gov.au/api//documentlist/{categoria}/Report_Ref/{relatorio}
+fontes:
+  - {relatorio: A90291, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Gascoyne Resources, Glenburgh, relatório anual de 2011"}
+  - {relatorio: A93504, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Gascoyne Resources, Glenburgh, relatório anual de 2012"}
+  - {relatorio: A97099, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Gascoyne Resources, Glenburgh, relatório anual de 2013"}
+  - {relatorio: A97164, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Doray Minerals, Andy Well, relatório anual de 2013"}
