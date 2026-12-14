@@ -9,7 +9,7 @@ um modelo, procurou-se outro prospecto com o mesmo desenho e AC em cima do solo.
    filtrados para *Aircore drilling* e ouro, de 2009 a 2022. Ficaram 866.
 2. **Arquivos digitais pela API do GeoDocs**, sem baixar: 507 têm um pacote de geoquímica de
    superfície e um de sondagem.
-3. **Quatro candidatos baixados, com o ok de Renan** (25 MB, hash em `data/raw/manifesto.csv`),
+3. **Quatro candidatos baixados** (25 MB, hash em `data/raw/manifesto.csv`),
    escolhidos por ter pacotes de tamanho parecido, o que sugere malha de solo e sondagem do
    mesmo porte.
 4. **Triagem** (`uv run python -m solo.triagem`): furos a até 50 m de uma amostra de solo, e
