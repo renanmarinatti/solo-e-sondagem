@@ -5,6 +5,7 @@ description = "A anomalia de solo previa onde a sondagem cortou ouro? Geoquímic
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pandas",
     "pyproj>=3.8.0",
