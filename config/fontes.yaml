@@ -6,3 +6,8 @@ fontes:
   - {relatorio: A93504, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Gascoyne Resources, Glenburgh, relatório anual de 2012"}
   - {relatorio: A97099, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Gascoyne Resources, Glenburgh, relatório anual de 2013"}
   - {relatorio: A97164, categoria: 10, lista: *lista, incluir: [_geochem_, _Geochem_, _drill_, _Drill_], descricao: "Doray Minerals, Andy Well, relatório anual de 2013"}
+  # Busca de outro prospecto (E3): relatórios com solo e aircore no mesmo ano.
+  - {relatorio: A84617, categoria: 10, lista: *lista, incluir: [_geochem_, _drill_], descricao: "AngloGold Ashanti, Tropicana Grupo 1, relatório de 2009"}
+  - {relatorio: A94616, categoria: 10, lista: *lista, incluir: [_geochem_, _drill_], descricao: "Ausgold, Katanning South, relatório de 2012"}
+  - {relatorio: A118435, categoria: 10, lista: *lista, incluir: [Surface sampling data, Drilling data], descricao: "Magnetic Resources, Hawks Nest, relatório de 2018"}
+  - {relatorio: A109700, categoria: 10, lista: *lista, incluir: [Surface Sampling, DH Drilling], descricao: "St Barbara, Pinjin North, relatório de 2016"}
