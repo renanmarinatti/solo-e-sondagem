@@ -29,8 +29,10 @@ Conferido nos dados, não no texto dos relatórios.
 - **Trado e vácuo:** 624 + 310 amostras em 2011 e 566 em 2012, a 25 m, com Au e um conjunto
   menor de elementos.
 - **Sondagem:** 1.156 furos únicos de 2010 a 2012 (458 AC, 335 RAB, 324 RC e 39 diamantados),
-  com teores de Au por intervalo, litologia e desvios. **168 furos ficam a até 50 m de uma
-  amostra do solo de 2012** (78 RC, 36 AC, 36 RAB e 18 DD).
+  com teores de Au por intervalo, litologia e desvios. 168 furos ficam a até 50 m de uma
+  amostra do arquivo de 2012 (78 RC, 36 AC, 36 RAB e 18 DD), **mas essa conta junta solo, trado
+  e rocha.** Corrigido na E3: só do solo, são 73 furos a até 50 m (55 RC e 18 DD), e nenhum AC
+  ou RAB; os furos rasos ficam perto do trado.
 
 **Andy Well não serve para este case:**
 - O solo são 209 pontos em 6 linhas, cada um analisado em três frações granulométricas
